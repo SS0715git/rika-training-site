@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>理科 図読みトレーニング</title>
+  <style>
+    :root {
+      --ink: #17202b;
+      --muted: #5b6675;
+      --line: #d9e1ea;
+      --paper: #ffffff;
+      --base: #f5f7fb;
+      --blue: #245bd6;
+      --green: #147a5a;
+      --orange: #b45a12;
+      --purple: #7a4cc2;
+      --shadow: 0 10px 24px rgba(23, 32, 43, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--base);
+      font-family: "Yu Gothic", "Meiryo", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    .hero,
+    .section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      padding: 30px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    .section {
+      padding: 22px;
+      margin: 18px 0;
+    }
+
+    .grade-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .grade-card {
+      display: flex;
+      min-height: 210px;
+      flex-direction: column;
+      gap: 10px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfdff;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .grade-card:hover {
+      border-color: var(--blue);
+      box-shadow: 0 8px 18px rgba(23, 32, 43, 0.07);
+    }
+
+    .grade-card strong {
+      font-size: 1.35rem;
+    }
+
+    .grade-card span {
+      color: var(--muted);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+    }
+
+    .pill {
+      border-radius: 999px;
+      padding: 3px 9px;
+      background: #e8f0ff;
+      color: #174eb8;
+      font-weight: 700;
+      font-size: 0.86rem;
+    }
+
+    .pill.green {
+      background: #e7f6ef;
+      color: var(--green);
+    }
+
+    .pill.orange {
+      background: #fff0df;
+      color: var(--orange);
+    }
+
+    .pill.purple {
+      background: #f0e9ff;
+      color: var(--purple);
+    }
+
+    .note {
+      border-left: 4px solid var(--orange);
+      border-radius: 0 8px 8px 0;
+      background: #fff0df;
+      padding: 12px 14px;
+      color: #513012;
+    }
+
+    @media (max-width: 840px) {
+      .grade-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>理科 図読みトレーニング</h1>
+      <p class="lead">愛知県入試を見据えて、図・表・グラフから条件を読み取り、根拠をもって答える練習をする教材です。学年を選んで始めてください。</p>
+    </header>
+
+    <section class="section">
+      <h2>学年を選ぶ</h2>
+      <div class="grade-grid">
+        <a class="grade-card" href="./grade1/">
+          <strong>中学1年</strong>
+          <span>植物・物質・大地・光や音など、基礎単元の図表読解。</span>
+          <div class="pill-row">
+            <span class="pill">27問</span>
+            <span class="pill green">基礎</span>
+            <span class="pill orange">入試風</span>
+          </div>
+        </a>
+        <a class="grade-card" href="./grade2/">
+          <strong>中学2年</strong>
+          <span>人体・化学変化・気象・電流など、条件整理が必要な問題。</span>
+          <div class="pill-row">
+            <span class="pill">27問</span>
+            <span class="pill green">標準</span>
+            <span class="pill orange">入試風</span>
+          </div>
+        </a>
+        <a class="grade-card" href="./grade3/">
+          <strong>中学3年</strong>
+          <span>遺伝・イオン・天体・運動とエネルギーを中心にした発展演習。</span>
+          <div class="pill-row">
+            <span class="pill">27問</span>
+            <span class="pill purple">高難度</span>
+            <span class="pill orange">入試風</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>使い方</h2>
+      <p>各学年ページでは、生物・化学・地学・物理のカテゴリーを選んで問題に進めます。答えは表示・非表示を切り替えられるので、授業投影にも自習にも使えます。</p>
+      <div class="note">GitHub Pagesで公開した場合、このトップページのURLだけを共有すれば、生徒はいつでも最新版にアクセスできます。</div>
+    </section>
+  </main>
+</body>
+</html>
